@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Accès VIP Aviator IA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* Page de chargement */
+    #loading-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #0f2027;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      flex-direction: column;
+      animation: fadeOut 1s ease 3s forwards;
+    }
+
+    #loading-text {
+      font-size: 1.8em;
+      color: #fff;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    #content {
+      opacity: 0;
+      animation: showContent 1s ease 3s forwards;
+    }
+
+    @keyframes showContent {
+      to { opacity: 1; }
+    }
+
+    body.loaded {
+      overflow-y: auto;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+      animation: dropIn 1s ease forwards;
+    }
+
+    @keyframes dropIn {
+      0% { transform: translateY(-100px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    .vip-box {
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 20px;
+      padding: 30px 25px;
+      max-width: 600px;
+      margin: 60px auto;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .vip-box p {
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    .btn, .bonus-section a, .whatsapp a {
+      background: linear-gradient(45deg, #e91e63, #ff6f91);
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: inline-block;
+      margin-top: 15px;
+      box-shadow: 0 5px 15px rgba(233, 30, 99, 0.4);
+    }
+
+    .btn:hover, .bonus-section a:hover, .whatsapp a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(233, 30, 99, 0.6);
+    }
+
+    .bonus-section, .whatsapp {
+      margin-top: 30px;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #aaa;
+      animation: fadeIn 3s ease;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.8em;
+      }
+
+      .btn, .bonus-section a, .whatsapp a {
+        width: 100%;
+        font-size: 1em;
+      }
+
+      .vip-box {
+        padding: 25px 15px;
+      }
+    }
+
+    /* Animation flottante lumineuse */
+    body::before {
+      content: '';
+      position: absolute;
+      top: -200px;
+      left: 50%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255,255,255,0.05), transparent 70%);
+      animation: floatLight 10s infinite linear;
+      transform: translateX(-50%);
+      z-index: 0;
+    }
+
+    @keyframes floatLight {
+      0% { transform: translateX(-50%) translateY(-200px); }
+      50% { transform: translateX(-40%) translateY(100px); }
+      100% { transform: translateX(-50%) translateY(-200px); }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading-screen">
+    <div id="loading-text">Chargement de l'accès VIP...</div>
+  </div>
+
+  <div id="content">
+    <div class="vip-box">
+      <h1>🎯 Bienvenue sur Aviator IA VIP</h1>
+      <p>Accédez à un tableau de bord puissant basé sur l'IA et la technologie Provably Fair.</p>
+
+      <div class="bonus-section">
+        <p>🔥 Inscris-toi avec le code promo <font color="yellow"><b>Chedeck22</b></font> et reçois :</p>
+        <p><strong>✅ 500 % de Bonus sur ton premier dépôt<br>✅ 30 % de remboursement assuré</strong></p>
+        <a href="https://lkxd.cc/5af4" target="_blank" rel="noopener noreferrer">💸 Je m'inscris maintenant</a>
+      </div>
+
+      <div class="whatsapp">
+        <p>📩 Une fois inscrit, envoie une preuve d'inscription (CAPTURE D'ÉCRAN) via WhatsApp.</p>
+        <p>✅ Vous recevrez ensuite un accès exclusif à l'application VIP.</p>
+        <a href="https://wa.me/221781312271?text=Salut%20!%20Je%20viens%20de%20m'inscrire%20avec%20ton%20lien%20Aviator%20🚀%20je%20veux%20acceder%20au%20dashbord%20" target="_blank" rel="noopener noreferrer">
+          📲 Envoyer la preuve sur WhatsApp
+        </a>
+      </div>
+    </div>
+    <footer>&copy; 2025 Aviator IA - Tous droits réservés.</footer>
+  </div>
+
+  <script>
+    window.addEventListener("load", function () {
+      document.body.classList.add("loaded");
+    });
+  </script>
+</body>
+</html>
